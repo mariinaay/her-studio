@@ -1,0 +1,2170 @@
+.main-title {
+    position: absolute;
+    z-index: 2;
+    font-family: 'Playfair Display', serif; /* La police chic à empattements */
+    font-size: 72px;         
+    font-weight: 400;                 /* Très fine */
+    text-transform: uppercase;        /* En majuscules */
+    letter-spacing: 4px;              /* Espacement élégant */
+    color: #ffffff;
+    margin: 0;
+    text-shadow: none;                /* On enlève l'effet d'ombre lourd */
+}
+
+.nav-links a, .dropdown-trigger {
+    font-family: 'Montserrat', sans-serif; /* Police très moderne et droite */
+    font-size: 13px !important;
+    font-weight: 400 !important;      
+    text-transform: uppercase;        
+    letter-spacing: 3px !important;   /* Très aérée */
+    color: #1a1a1a !important;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* 🎯 LES SOUS-MENUS DÉROULANTS */
+.dropdown-menu a {
+    font-family: 'Montserrat', sans-serif;
+    color: #111111 !important;
+    padding: 10px 24px;
+    text-decoration: none;
+    display: block;
+    font-size: 12px !important;
+    font-weight: 400 !important; 
+    text-transform: uppercase;        
+    letter-spacing: 2px;
+    margin: 0 !important;
+    transition: all 0.2s ease;
+}
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif; /* Police similaire à celle de Figma */
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* --- BARRE DE NAVIGATION --- */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Modifié pour être plus gros, gras et noir */
+.nav-links a {
+    text-decoration: none;
+    color: #000000;         /* Noir pur */
+    margin: 0 15px;
+    font-size: 20px;        /* Plus gros (anciennement 14px) */
+    font-weight: 700;       /* En gras (tu peux aussi écrire 'bold') */
+}
+
+.nav-buttons button {
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nav-links a:hover {
+    color: #c49a6c !important; /* Optionnel : une touche de couleur dorée/nude chic au survol */
+}
+
+
+
+
+
+.btn-signin {
+    background: transparent;
+    border: none;
+    color: #333;
+}
+
+.btn-register {
+    background-color: #111;
+    color: #fff;
+    border: none;
+}
+
+/* --- SECTION BIENVENUE / BANNIÈRE HERO --- */
+/* --- SECTION BIENVENUE / BANNIÈRE HERO --- */
+/* --- SECTION BIENVENUE / BANNIÈRE HERO --- */
+.hero-section {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.image-hero-container {
+    width: 100%;
+    aspect-ratio: 16 / 5;   /* 🎯 NOUVEAU : Calcule automatiquement la hauteur parfaite sans couper les visages */
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;   
+}
+
+.image-hero-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%; /* Cadre parfaitement le haut de l'image (les visages) */
+}
+
+/* Le titre "WELCOME" au centre en italique */
+.main-title {
+    position: absolute;
+    z-index: 2;
+    font-size: 70px;         
+    font-weight: 800;
+    font-style: italic; 
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.5); 
+    margin: 0;
+}
+/* --- SECTION CITATIONS (GRILLE) --- */
+.quotes-section {
+    max-width: 400px;         /* Section très compacte */
+    margin: 20px 0 20px 50px; /* Calé à gauche */
+    padding: 0;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;      /* Aligne l'icône et le texte sur la même ligne */
+    gap: 10px;                /* Espace serré entre l'icône et le titre */
+    text-align: left;         
+    margin-bottom: 4px;       
+}
+
+/* 🎯 RÉDUIT : L'icône de la citation */
+.quote-icon {
+    width: 700px;              /* Petite taille pour l'icône (ajuste si besoin) */
+    height: auto;
+    object-fit: contain;
+}
+
+/* 🎯 RÉDUIT : Le titre "Quotes" */
+.section-title {
+    font-size: 24px;          /* Titre plus discret et proportionné */
+    font-weight: 700;
+    color: #000000;
+    margin: 0;                /* Enlève les marges par défaut qui prennent de la place */
+}
+
+/* Configuration de la grille à 3 colonnes comme sur l'image */
+.quotes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.quote-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 24px;
+    border-radius: 6px;
+}
+
+.quote-text {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+.user-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.user-desc {
+    font-size: 12px;
+    color: #777;
+}
+.logo img {
+    height: 150px;
+    width: auto; 
+    border-radius: 50%;
+    object-fit: auto;
+}
+/* --- CONFIGURATION DU MENU DÉROULANT (DROPDOWN) --- */
+
+/* Permet de positionner le menu par rapport à l'onglet Products */
+/* --- CONFIGURATION DU MENU DÉROULANT STYLE CHIC --- */
+
+/* Conteneur principal */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Le menu qui descend */
+.dropdown-menu {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px); /* Centre le menu par rapport à "Products" */
+    min-width: 200px;
+    
+    /* Effet "Glassmorphism" : fond blanc translucide + flou de l'image derrière */
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    
+    /* Bordures et ombres douces (effet haut de gamme) */
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    
+    padding: 12px 0;
+    z-index: 100;
+    
+    /* Animation de transition fluide */
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Style des liens à l'intérieur */
+.dropdown-menu a {
+    color: #111111 !important;
+    padding: 10px 24px;
+    text-decoration: none;
+    display: block;
+    font-size: 15px !important;
+    font-weight: 500 !important; /* Gras élégant mais pas lourd */
+    letter-spacing: 0.3px;
+    margin: 0 !important;
+    transition: all 0.2s ease;
+}
+
+/* Effet au survol d'une option du menu */
+.dropdown-menu a:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+    padding-left: 28px; /* Léger décalage vers la droite super fluide */
+    color: #c49a6c !important; /* Optionnel : une touche de couleur dorée/nude chic au survol */
+}
+
+/* 🎯 APPARITION FLUIDE AU SURVOL */
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0); /* Remonte légèrement en apparaissant */
+}
+/* ==========================================================================
+   5. SECTIONS ABOUT & DIVERSITÉ (STYLISÉES ET HARMONISÉES)
+   ========================================================================== */
+.about-section {
+    display: flex;
+    width: 100%;
+    min-height: 520px;
+    background-color: #f2e9e1;
+    margin: 40px 0;        /* ← seulement haut/bas, plus de margin-left */
+    padding: 0;
+    overflow: hidden;
+    gap: 290px;
+    padding-left: 10px;
+}
+/* 📸 LES IMAGES : Elles prennent 50% pile de l'écran, sans trous ni espaces */
+.about-image-container {
+    width: 20%;                 /* Occupe exactement la moitié gauche ou droite */
+    height: 100%;      
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    padding: 0;                 /* Supprime tout décalage ou marge parasite */
+    box-sizing: border-box;
+}
+
+.about-image-container img {
+    width: 100%;                /* S'étire sur toute la largeur des 50% */
+    height: 100%;               /* S'étire sur toute la hauteur disponible */
+    object-fit: cover;          /* Coupe proprement les bords pour un effet bannière de luxe */
+    border-radius: 10px; /* 🎯 MODIFIE CE CHIFFRE : plus le chiffre est grand, plus c'est arrondi ! */
+    display: block;
+
+}
+
+/* 📄 LES BLOCS DE TEXTE : Alignement et espacement parfaits */
+.about-text-container {
+    width: 50%;
+    background-color: #f2e9e1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    /* Centre le texte verticalement par rapport à la photo */
+    align-items: flex-start;  
+    padding: 60px 80px;         /* Repousse le texte vers l'intérieur pour ne plus coller aux bords */
+    box-sizing: border-box;
+}
+
+/* 🖋️ HARMONISATION DES ÉCRITURES (Look identique pour le haut et le bas) */
+.about-subtitle {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase;
+    letter-spacing: 3px !important; /* Espacement chic et aéré */
+    color: #6d645e;
+    margin-bottom: 12px;
+}
+
+.about-title {
+    font-family: 'Playfair Display', serif !important; 
+    font-size: 38px !important;
+    font-weight: 400 !important;    /* Très fin et sophistiqué */
+    text-transform: uppercase;
+    color: #1a1a1a;
+    margin: 0 0 24px 0;
+    letter-spacing: 1px;
+}
+
+.about-paragraph {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;    /* Écritures fines et légères */
+    color: #4a4440;
+    line-height: 1.7 !important;    /* Donne de l'espace entre les lignes pour respirer */
+    margin: 0 0 18px 0;
+    max-width: 460px;               /* Empêche les lignes de s'étaler trop loin */
+}
+
+/* Le bouton rectangulaire épuré */
+.about-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 35px;
+    border: 1px solid #1a1a1a;
+    background-color: transparent;
+    color: #1a1a1a;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.about-button:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* 📱 RESPONSIVE : Sur téléphone, la photo passe au-dessus du texte */
+@media (max-width: 768px) {
+    .about-section {
+        flex-direction: column;
+    }
+    .about-image-container, .about-text-container {
+        width: 100%;
+    }
+    .about-text-container {
+        padding: 40px 30px;
+    }
+}
+
+.footer {
+  background: #f7f7f7;
+  border-top: 1px solid #ddd;
+  padding: 40px 48px 0;
+  font-size: 13px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr 1.2fr;
+  gap: 32px;
+}
+.col-title { font-weight: 600; font-size: 13px; margin: 0 0 12px; }
+.col-links { list-style: none; margin: 0; padding: 0; }
+.col-links li { margin-bottom: 8px; }
+.col-links a { color: #666; text-decoration: none; font-size: 12px; }
+.logo-name { font-weight: 600; font-size: 15px; margin: 0 0 2px; }
+.logo-sub { font-size: 11px; color: #888; margin: 0 0 16px; }
+.subscribe-label { font-weight: 600; font-size: 12px; margin: 0 0 8px; }
+.sub-row { display: flex; gap: 6px; }
+.sub-row input { font-size: 11px; padding: 6px 8px; border: 1px solid #ccc; border-radius: 4px; width: 120px; }
+.sub-btn { font-size: 11px; padding: 6px 12px; background: #222; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+.contact-item { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 12px; color: #666; }
+.social-row { display: flex; gap: 8px; margin-top: 12px; }
+.social-icon { width: 28px; height: 28px; border-radius: 50%; background: #222; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 11px; }
+.footer-bottom { border-top: 1px solid #ddd; margin-top: 32px; padding: 14px 0; display: flex; justify-content: space-between; font-size: 11px; color: #888; }
+.footer-bottom-links { display: flex; gap: 16px; }
+.footer-bottom-links a { color: #888; text-decoration: none; }
+
+.footer-logo {
+  width: 120px;    /* ← change cette valeur pour ajuster la taille */
+  height: auto;   /* garde les proportions */
+  display: block;
+  margin-bottom: 12px;
+    border-radius: 50%;
+
+
+}
+.social-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background: #444;
+}
+.footer-bottom {
+  justify-content: center;
+}
+
+
+
+
+.contact-header {
+    background-color: #f9f9f9;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 1px solid #eeeeee;
+
+
+
+}
+
+.breadcrumbs {
+    font-size: 0.85rem;
+    color: #888888;
+    margin-bottom: 10px;
+}
+
+.contact-header h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 3px;
+    
+    /* ÉTAPE 1 : Ajuste le vide ici */
+    padding-top: 60px;    /* Espace au-dessus du titre */
+    margin-bottom: 80px;  /* Espace entre le titre et le tableau (pousse vers le bas) */
+    
+    color: #111111;
+
+
+}
+
+/* ---- Conteneur Principal de la page ---- */
+.main-wrapper {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.content-section {
+    display: flex;
+    gap: 50px;
+}
+
+/* ---- Côté Gauche : Formulaire ---- */
+.form-container {
+    flex: 2;
+}
+
+.form-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #111111;
+}
+
+.section-desc {
+    font-size: 0.95rem;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+/* Formulaire en grille à 2 colonnes */
+.grid-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-box.full-width {
+    grid-column: span 2;
+}
+
+.input-box label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #222222;
+}
+
+.input-box input, 
+.input-box textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background-color: #fafafa;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-box input:focus, 
+.input-box textarea:focus {
+    border-color: black     ;
+    background-color: #ffffff;
+}
+
+/* Bouton Envoyer */
+.btn-send {
+    background-color: black;
+    color: #ffffff;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-send:hover {
+    background-color: #333333;
+}
+
+/* ---- Côté Droit : Encart Infos ---- */
+.info-sidebar {
+    flex: 1;
+    background-color: #f7f7f7;
+    padding: 40px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+.info-sidebar h3 {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    color: #111111;
+}
+
+.info-block {
+    margin-bottom: 20px;
+}
+
+.info-block h4 {
+    font-size: 0.95rem;
+    color: #111111;
+    margin-bottom: 5px;
+}
+
+.info-block p {
+    font-size: 0.9rem;
+    color: #666666;
+    line-height: 1.5;
+}
+
+/* Réseaux Sociaux */
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    background-color: #ffffff;
+    color: #333333;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #ff2a3a;
+    color: #ffffff;
+}
+
+/* ---- SECTION CARTE (Pleine Largeur) ---- */
+.map-section {
+    width: 100%;
+    height: 450px;
+    margin-top: 50px;
+    border-top: 1px solid #eeeeee;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+}
+
+/* ---- La Barrette de Localisation en CSS ---- */
+.custom-marker {
+    display: flex;
+    align-items: center;
+}
+
+.marker-pin {
+    width: 14px;
+    height: 14px;
+    background: #ff2a3a;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.marker-label {
+    background: #ff2a3a;
+    color: white;
+    padding: 5px 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 4px;
+    white-space: nowrap;
+    margin-left: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+
+/* ---- Conteneur de Contenu ---- */
+.about-container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 40px;
+}
+
+/* ---- Section Créateur (Layout Côte à Côte) ---- */
+.creator-section {
+    display: flex;
+    align-items: center;
+    gap: 80px; /* Grand espace entre l'image et le texte pour un effet "Luxury" */
+        margin-bottom: 100px; /* Ajoute un espace sympa entre tes deux sections */
+
+}
+
+
+
+/* Règle spéciale UNIQUEMENT pour la section qui a la classe "reverse" */
+.creator-section.reverse {
+    flex-direction: row-reverse; /* Aligne l'image à droite et le texte à gauche */
+}
+
+.creator-image {
+    flex: 1;
+    overflow: hidden;
+}
+
+.creator-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    filter: sepia(10%) contrast(95%); /* Petit filtre pour adoucir les couleurs et coller au thème */
+}
+
+.creator-text {
+    flex: 1.2; /* Donne un tout petit peu plus de place au texte */
+}
+
+.section-subtitle {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #9e9181;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.creator-text h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #2b251f;
+    margin-bottom: 25px;
+}
+
+.creator-text p {
+    font-size: 0.9rem;
+    color: #6e6355;
+    margin-bottom: 20px;
+    font-weight: 300;
+    text-align: justify;
+}
+
+/* Bouton élégant sous le texte */
+.btn-discover {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: #2b251f;
+    text-decoration: none;
+    border-bottom: 1px solid #2b251f;
+    padding-bottom: 5px;
+    transition: opacity 0.3s;
+}
+
+.btn-discover:hover {
+    opacity: 0.7;
+}
+
+
+
+
+
+
+.checkout-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #f5f5f5;
+}
+
+/* Titre principal centré */
+.page-title {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 60px;
+    color: #111111;
+    padding-top: 60px;    /* Espace au-dessus du titre */
+    margin-bottom: 80px;  /* Espace entre le titre et le tableau (pousse vers le bas) */
+}
+
+/* ---- TABLEAU DES PRODUITS ---- */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.cart-table th {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #666666;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+/* Alignements spécifiques du header */
+.th-price, .th-qty, .th-subtotal {
+    text-align: center;
+}
+.th-subtotal {
+    width: 120px;
+}
+.th-actions {
+    width: 40px;
+}
+
+/* Lignes de produits */
+.cart-item-row td {
+    padding: 25px 0;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: middle;
+}
+
+/* Image */
+.td-img {
+    width: 100px;
+}
+
+.product-img-placeholder {
+    width: 80px;
+    height: 100px;
+    background-color: #eaeaea; /* En attendant l'image du back */
+    overflow: hidden;
+}
+
+.product-img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Textes du produit */
+.product-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #111111;
+    margin-bottom: 5px;
+}
+
+.product-attributes {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #777777;
+    letter-spacing: 0.5px;
+}
+
+/* Prix et sous-totaux */
+.td-price, .td-subtotal {
+    font-size: 0.9rem;
+    color: #111111;
+    text-align: center;
+}
+
+/* Gestionnaire de Quantité Minimaliste (- 1 +) */
+.td-qty {
+    text-align: center;
+}
+
+.qty-counter {
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+}
+
+.qty-control {
+    background: none;
+    border: none;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #111111;
+}
+
+.qty-input {
+    width: 30px;
+    text-align: center;
+    border: none;
+    background: none;
+    font-size: 0.9rem;
+    color: #111111;
+    outline: none;
+    -moz-appearance: textfield;
+}
+
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Bouton supprimer (Petite croix) */
+.remove-item-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #111111;
+    font-size: 0.9rem;
+    transition: opacity 0.2s;
+}
+
+.remove-item-btn:hover {
+    opacity: 0.5;
+}
+
+/* ---- ACTIONS SOU COUPOUN / BARRE DE CODE ---- */
+.cart-table-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+.coupon-area {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #111111; /* Ligne sous le code promo de l'image */
+    width: 300px;
+    padding-bottom: 5px;
+}
+
+.coupon-input {
+    border: none;
+    background: transparent;
+    font-size: 0.85rem;
+    outline: none;
+    flex: 1;
+    color: #111111;
+}
+
+.coupon-input::placeholder {
+    color: #999999;
+}
+
+.btn-apply-coupon {
+    background: transparent;
+    border: 1px solid #111111;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 6px 15px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    background-color: #f5f5f5;
+}
+
+
+
+/* ---- ENCART DU RÉCAPITULATIF (ALIGNÉ À DROITE) ---- */
+.summary-section-container {
+    display: flex;
+    justify-content: flex-end; /* Aligne le bloc à droite */
+    
+    /* ÉTAPE 1 : Crée un très grand espace pour pousser tout le bloc vers le bas de la page */
+    margin-top: 120px; 
+    padding-bottom: 60px; /* Espace de sécurité tout en bas du site */
+}
+
+.cart-summary-box {
+    width: 350px; /* Largeur équilibrée pour le bloc de prix */
+}
+
+.cart-summary-box h3 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    color: #111111;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #111111;
+    padding: 15px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.summary-line.shipping-line {
+    border-bottom: 1px solid #111111; /* Ligne noire plus épaisse avant le total */
+}
+
+.summary-line.total-final-line {
+    border-bottom: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding-top: 20px;
+    padding-bottom: 25px;
+}
+
+/* Bouton Noir "Proceed to Checkout" */
+.btn-proceed-checkout {
+    width: 100%;
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-proceed-checkout:hover {
+    background-color: #333333;
+}
+
+/* ---- Responsive Design ---- */
+@media (max-width: 768px) {
+    .cart-table thead {
+        display: none; /* Cache les titres du tableau sur mobile */
+    }
+    
+    .cart-item-row {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        padding: 20px 0;
+    }
+    
+    .cart-item-row td {
+        border-bottom: none;
+        padding: 5px 0;
+        text-align: left;
+    }
+    
+    .td-price, .td-subtotal, .td-qty {
+        text-align: left;
+    }
+    
+    .td-remove {
+        position: absolute;
+        top: 20px;
+        right: 0;
+    }
+    
+    .cart-table-actions {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+    
+    .coupon-area {
+        width: 100%;
+    }
+    
+    .summary-section-container {
+        justify-content: center;
+    }
+    
+    .cart-summary-box {
+        width: 100%;
+    }
+}
+
+
+.login-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 50px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    
+    /* Centre uniquement horizontalement de gauche à droite */
+    margin: 40px auto;
+
+    
+}
+
+/* Titre "Login" style éditorial */
+.login-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    color: #111111;
+    margin-bottom: 15px;
+}
+
+/* Texte sous le titre */
+.login-subtitle {
+    font-size: 0.9rem;
+    color: #555555;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    font-weight: 400;
+}
+
+/* ---- FORMULAIRE ET CHAMPS ---- */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px; /* Espace régulier entre les champs */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #333333;
+}
+
+/* Les inputs (Email & Password) */
+.form-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px; /* Légèrement arrondi comme le modèle */
+    font-size: 0.9rem;
+    color: #111111;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input::placeholder {
+    color: #999999;
+}
+
+/* Effet au clic sur un champ */
+.form-group input:focus {
+    border-color: #8c7a6b; /* Rappel de la couleur de la marque */
+}
+
+/* ---- LE BOUTON MARRON ARRONDI ---- */
+.btn-login-submit {
+    align-self: flex-start; /* Aligne le bouton à gauche sans prendre toute la largeur */
+    background-color: #76695c; /* Couleur marron terre/taupe exacte de la photo */
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 20px; /* Bouton style "pilule" très arrondi */
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(118, 105, 92, 0.2); /* Ombre douce sous le bouton */
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-login-submit:hover {
+    background-color: #5f5449; /* Devient un peu plus foncé au survol */
+}
+
+.btn-login-submit:active {
+    transform: scale(0.98);
+}
+
+/* ---- TEXTE BAS DE PAGE (SIGN UP) ---- */
+.signup-redirect {
+    font-size: 0.85rem;
+    color: #444444;
+    margin-top: 30px;
+    font-weight: 400;
+}
+
+.signup-redirect a {
+    color: #bfa38a; /* Couleur beige doré pour le lien d'inscription */
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 3px;
+}
+
+.signup-redirect a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+/* CONTAINER BOUTIQUE */
+.shop-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Titre BEST SELLERS calé à gauche */
+.section-title {
+    text-align: left;
+    font-size: 1.2rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+/* Grille 3 produits par ligne */
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4% 2%; /* Écart vertical de 4% et horizontal de 2% */
+}
+
+/* Configuration des cartes de produits pour en faire 3 par ligne */
+.product-card {
+    flex: 0 0 32%; /* Environ 1/3 de la largeur globale */
+    margin-bottom: 20px;
+}
+
+/* Boîte de l'image (Carré gris propre sans bordure parasite) */
+.product-image-container {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #e8e8e8;
+    margin-bottom: 15px;
+}
+
+.product-info {
+    text-align: left;
+}
+
+.product-name {
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: #444444;
+}
+
+/* ---- RESTRUCTURATION COMPLÈTE DU FOOTER ---- */
+.main-footer {
+    background-color: #fcfaf7;
+    border-top: 1px solid #e0e0e0; /* Uniquement une fine ligne au-dessus du footer */
+    padding-top: 60px;
+    margin-top: 80px;
+    width: 100%;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 160px;
+}
+
+/* Colonne Logo de marque */
+.footer-brand {
+    flex: 1.2;
+}
+
+.brand-logo-placeholder {
+    width: 120px;
+    height: 120px;
+    background-color: #e3ded7;
+    border-radius: 50%; /* Cercle parfait pour le logo Her Studio */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-logo-placeholder span {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Styles des titres et listes du footer */
+.footer-column h4 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #111111;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    font-size: 0.85rem;
+    color: #555555;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-column ul li a:hover {
+    color: #111111;
+}
+
+/* Contacts et icônes réseaux */
+.footer-contact .contact-info {
+    font-size: 0.85rem;
+    color: #555555;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    background-color: #111111;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.social-icons a:hover {
+    opacity: 0.8;
+}
+
+/* Zone copyright tout en bas */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 20px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.75rem;
+    color: #777777;
+}
+
+.footer-bottom-links a {
+    color: #777777;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.footer-bottom-links a:hover {
+    color: #111111;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.product-page-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* ---- Structure Flexbox (2 Colonnes) ---- */
+.product-hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 8%;
+    margin-bottom: 60px;
+}
+
+/* ---- Colonne Gauche : Galerie Photos ---- */
+.product-gallery {
+    flex: 0 0 46%;
+}
+
+.main-image-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #e8e3dc;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+
+
+
+/* ---- Colonne Droite : Infos Produit ---- */
+.product-details {
+    flex: 0 0 46%;
+    padding-top: 10px;
+}
+
+.title-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 30px;
+}
+
+.product-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.product-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #555555;
+}
+
+/* ---- Zone d'Achat (Quantité + Bouton Large) ---- */
+.purchase-zone {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+/* Sélecteur de quantité */
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    border: 1px solid #111111;
+    background-color: transparent;
+    height: 48px;
+    padding: 0 5px;
+}
+
+.qty-btn {
+    background: none;
+    border: none;
+    font-size: 0.8rem;
+    cursor: pointer;
+    padding: 0 12px;
+    height: 100%;
+    color: #111111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qty-input {
+    width: 40px;
+    text-align: center;
+    border: none;
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #111111;
+    -moz-appearance: textfield;
+}
+
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Gestion du lien panier pour qu'il prenne toute la largeur restante */
+.purchase-zone .cart-link {
+    flex: 1; 
+    text-decoration: none;
+    display: block;
+}
+
+/* Bouton ADD TO CART (Prend 100% de la largeur du lien) */
+.btn-cart {
+    width: 100%;
+    height: 48px;
+    padding: 0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border: none;
+    text-transform: uppercase;
+    background-color: #c7bdae; /* Couleur beige de ta maquette */
+    color: #fff;
+    transition: background-color 0.2s ease;
+}
+
+.btn-cart:hover {
+    background-color: #b5aa9b;
+}
+
+/* ---- Description Unique ---- */
+.product-tabs {
+    border-top: 1px solid #e0dbd3;
+    border-bottom: 1px solid #e0dbd3;
+}
+
+.tab-header {
+    padding: 18px 0 10px 0;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tab-content {
+    padding-bottom: 20px;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #666666;
+}
+
+/* ---- Séparateur & Recommandations ---- */
+.separator {
+    border: none;
+    border-top: 1px solid #e0dbd3;
+    margin: 60px 0;
+}
+
+.suggestions-section {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.suggestions-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+}
+
+.suggestions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.suggested-card {
+    width: 100%;
+    text-align: center;
+}
+
+.suggested-image-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.suggested-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.suggested-card h3 {
+    margin-top: 12px;
+    font-size: 0.95rem;
+}
+
+.suggested-card p {
+    margin-top: 6px;
+    font-size: 0.9rem;
+}
+
+
+.back-zone {
+    margin-bottom: 20px;
+}
+
+/* Style du lien Retour */
+.btn-back {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    color: #111111;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px; /* Espace entre la flèche et le texte */
+    transition: opacity 0.2s ease;
+    background: none; 
+    border: none;
+    padding: 0;       /* Optionnel : supprime l'espace interne par défaut */
+    cursor: pointer;
+}
+
+.btn-back:hover {
+    opacity: 0.6; /* Petit effet de survol sympa */
+}
+
+.checkout-container {
+    display: table;
+    width: 100%;
+    min-height: calc(100vh - 90px);
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+/* ---- COLONNE GAUCHE (BLANC) ---- */
+.checkout-form-column {
+    display: table-cell;
+    width: 58%;
+    padding: 60px 8% 60px 12%;
+    vertical-align: top;
+}
+
+.checkout-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 40px;
+    color: #111111;
+}
+
+.form-section {
+    margin-bottom: 45px;
+}
+
+.section-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    background-color: #111111;
+    color: #ffffff;
+    border-radius: 50%;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    color: #111111;
+}
+
+.input-group input {
+    width: 100%;
+    height: 46px;
+    padding: 0 15px;
+    border: 1px solid #e0dbd3;
+    background-color: #faf9f6;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    color: #111111;
+    border-radius: 2px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.input-group input:focus {
+    border-color: #111111;
+}
+
+.input-row {
+    display: flex;
+    gap: 15px;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+.card-icons-row {
+    display: flex;
+    gap: 12px;
+    font-size: 1.8rem;
+    color: #c7bdae;
+    margin-bottom: 20px;
+}
+
+.wrapper-input-icon {
+    position: relative;
+}
+
+.wrapper-input-icon input {
+    padding-right: 40px;
+}
+
+.field-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #c7bdae;
+    font-size: 1rem;
+}
+
+.btn-submit-order {
+    width: 100%;
+    height: 50px;
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit-order:hover {
+    background-color: #333333;
+}
+
+/* ---- COLONNE DROITE (BEIGE) ---- */
+.checkout-summary-column {
+    display: table-cell;
+    width: 42%;
+    background-color: #eae5dd; 
+    padding: 60px 12% 60px 6%;
+    vertical-align: top;
+    border-left: 1px solid #e0dbd3;
+}
+
+.summary-sticky-box {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 40px;
+}
+
+.summary-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+    color: #111111;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    color: #444444;
+}
+
+.free-text {
+    color: #666666;
+}
+
+.summary-divider {
+    border: none;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    margin: 20px 0;
+}
+
+.total-row {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #111111;
+    margin-bottom: 35px;
+}
+
+
+/* ==========================================================================
+   ESPACE PERSONNEL & MENU AVATAR CONNECTÉ - HER STUDIO
+   ========================================================================== */
+
+/* ---- DESIGN DE L'AVATAR ET DROPDOWN DANS LA NAVBAR ---- */
+.auth-logged-in {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.user-avatar-container {
+    position: relative;
+    cursor: pointer;
+    padding: 5px;
+}
+.user-bitmoji {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #e0dbd3;
+    transition: transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c7bdae;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.user-avatar-container:hover .user-bitmoji {
+    transform: scale(1.05);
+}
+
+.user-profile-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #ffffff;
+    border: 1px solid #e0dbd3;
+    min-width: 240px;
+    border-radius: 4px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    padding: 15px 0;
+    margin-top: 0;
+    z-index: 1000;
+    display: none;
+}
+
+.user-avatar-container:hover .user-profile-dropdown {
+    display: block;
+}
+.dropdown-user-info {
+    padding: 0 20px 10px 20px;
+}
+
+.dropdown-user-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111111;
+    margin: 0 0 2px 0;
+}
+
+.dropdown-user-email {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    color: #8c857b;
+    margin: 0;
+}
+
+.dropdown-divider {
+    border: none;
+    border-top: 1px solid #f0ede9;
+    margin: 10px 0;
+}
+
+.dropdown-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    color: #555555;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.dropdown-link i {
+    font-size: 0.9rem;
+    color: #c7bdae;
+    width: 16px;
+}
+
+.dropdown-link:hover {
+    background-color: #faf9f6;
+    color: #111111;
+}
+
+.dropdown-link.logout {
+    color: #b05c5c;
+}
+.dropdown-link.logout i {
+    color: #b05c5c;
+}
+
+
+/* ---- STRUCTURATION DE LA PAGE DES INFORMATIONS ---- */
+.account-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: flex;
+    gap: 60px;
+}
+
+.account-sidebar {
+    flex: 0 0 260px;
+    border-right: 1px solid #e0dbd3;
+    padding-right: 30px;
+}
+
+.user-greeting {
+    margin-bottom: 40px;
+}
+
+.welcome-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    color: #8c857b;
+    margin: 0 0 5px 0;
+}
+
+.user-display-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin: 0;
+    color: #111111;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-item {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    color: #555555;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu-item i {
+    color: #c7bdae;
+}
+
+.menu-item:hover, .menu-item.active {
+    background-color: #faf9f6;
+    color: #111111;
+    font-weight: 500;
+}
+
+.menu-item.logout-item {
+    margin-top: 20px;
+    border-top: 1px solid #f0ede9;
+    color: #b05c5c;
+}
+.menu-item.logout-item i { color: #b05c5c; }
+
+.account-content {
+    flex: 1;
+}
+
+.page-main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin: 0 0 10px 0;
+    color: #111111;
+}
+
+.page-main-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    color: #777777;
+    margin-bottom: 40px;
+}
+
+/* Les Cartes / Blocs d'informations */
+.info-card-block {
+    background-color: #ffffff;
+    border: 1px solid #e0dbd3;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+.block-header {
+    padding: 20px 25px;
+    border-bottom: 1px solid #f0ede9;
+}
+
+.block-header h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #111111;
+}
+
+.block-body {
+    padding: 25px;
+}
+
+.grid-2-cols {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.static-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    color: #8c857b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.field-value {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #111111;
+}
+
+/* Dernières Commandes */
+.last-order-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.order-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.order-number {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111111;
+}
+
+.order-date {
+    font-size: 0.8rem;
+    color: #777777;
+}
+
+.status-badge {
+    background-color: #faf9f6;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border: 1px solid #e0dbd3;
+    color: #8c857b;
+}
+
+
+
+
+
+/* Container de la page "Mon Compte" quand on n'est pas connecté */
+.arccount-containe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh; /* Prend 60% de la hauteur de l'écran pour bien centrer */
+  gap: 20px;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Le texte d'information */
+.arccount-containe p {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 0;
+}
+
+/* Le lien "Se connecter" */
+.arccount-containe a {
+  padding: 12px 24px;
+  background-color: #000; /* Couleur noire, à adapter */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+/* Effet au survol du bouton */
+.arccount-containe a:hover {
+  background-color: #333;
+}
+
+
+.checkout-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.checkout-item-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.checkout-item-img {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #f0ede8;
+}
+
+.checkout-item-info {
+    flex: 1;
+}
+
+.checkout-item-name {
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.checkout-item-qty {
+    font-size: 0.8rem;
+    color: #999;
+    margin: 4px 0 0;
+}
+
+.checkout-item-price {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 0;
+    white-space: nowrap;
+}
