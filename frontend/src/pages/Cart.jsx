@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
+import { formatPrice } from '../utils/formatPrice'
 
 
 function Cart() {
@@ -8,7 +9,7 @@ function Cart() {
   if (items.length === 0) {
   return (
     <main className="checkout-wrapper">
-      <h1 className="page-title">CHECKOUT</h1>
+      <h1 className="page-title">PANIER</h1>
       <div style={{
         display: 'flex',
         flexDirection: 'column',
@@ -46,16 +47,16 @@ function Cart() {
 
   return (
     <main className="checkout-wrapper">
-      <h1 className="page-title">CHECKOUT</h1>
+      <h1 className="page-title">PANIER</h1>
 
       <table className="cart-table">
         <thead>
           <tr>
-            <th className="th-product">Product</th>
+            <th className="th-product">Produit</th>
             <th className="th-empty"></th>
-            <th className="th-price">Price</th>
-            <th className="th-qty">Quantity</th>
-            <th className="th-subtotal">Subtotal</th>
+            <th className="th-price">Prix</th>
+            <th className="th-qty">Quantité</th>
+            <th className="th-subtotal">Sous-total</th>
             <th className="th-actions"></th>
           </tr>
         </thead>
@@ -78,7 +79,7 @@ function Cart() {
     <h2 className="product-name">{item.name}</h2>
   </Link>
 </td>
-              <td className="td-price">${item.price.toFixed(2)}</td>
+              <td className="td-price">{formatPrice(item.price)}</td>
               <td className="td-qty">
                 <div className="qty-counter">
                   <button type="button" className="qty-control btn-down" onClick={() => updateQuantity(item.id, item.quantity - 1)}>-</button>
@@ -92,7 +93,7 @@ function Cart() {
                   <button type="button" className="qty-control btn-up" onClick={() => updateQuantity(item.id, item.quantity + 1)}>+</button>
                 </div>
               </td>
-              <td className="td-subtotal">${(item.price * item.quantity).toFixed(2)}</td>
+              <td className="td-subtotal">{formatPrice(item.price * item.quantity)}</td>
               <td className="td-remove">
                 <button type="button" className="remove-item-btn" aria-label="Delete item" onClick={() => removeFromCart(item.id)}>
                   <i className="fa-solid fa-xmark"></i>
@@ -106,25 +107,25 @@ function Cart() {
       <div className="cart-table-actions">
         <div className="summary-section-container">
           <div className="cart-summary-box">
-            <h3>Cart Total</h3>
+            <h3>Total du Panier</h3>
             <div className="summary-line">
-              <span>Subtotal</span>
-              <span>${subtotal.toFixed(2)}</span>
+              <span>Sous-total</span>
+              <span>{formatPrice(subtotal)}</span>
             </div>
             <div className="summary-line shipping-line">
-              <span>Shipping</span>
-              <span>Free</span>
+              <span>Frais de Livraison</span>
+              <span>Gratuit</span>
             </div>
             <div className="summary-line total-final-line">
               <span>Total</span>
-              <span>${total.toFixed(2)}</span>
+              <span>{formatPrice(total)}</span>
             </div>
             <Link
               to="/checkout"
               className="btn-proceed-checkout"
               style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', boxSizing: 'border-box' }}
             >
-              PROCEED TO CHECKOUT
+              PASSER COMMANDE
             </Link>
           </div>
         </div>

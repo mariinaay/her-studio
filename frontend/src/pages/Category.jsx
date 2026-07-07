@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { API_URL, SERVER_URL } from '../config/api'
+import { formatPrice } from '../utils/formatPrice'
 
 function Category() {
   const { type } = useParams()
@@ -33,7 +34,7 @@ function Category() {
               </div>
               <div className="product-info">
                 <h3 className="product-name">{product.name}</h3>
-                <p className="product-price">${Number(product.price).toFixed(2)}</p>
+                <p className="product-price">{formatPrice(product.price)}</p>
               </div>
             </Link>
           </div>

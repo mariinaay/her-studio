@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import { useAuth } from '../context/AuthContext'
 import { API_URL } from '../config/api'
+import { formatPrice } from '../utils/formatPrice'
 
 function Checkout() {
   const { items, subtotal, total, clearCart } = useCart()
@@ -49,37 +50,37 @@ function Checkout() {
   return (
     <main className="checkout-container">
       <section className="checkout-form-column">
-        <h1 className="checkout-title">Checkout</h1>
+        <h1 className="checkout-title">Panier</h1>
 
         {error && <p style={{ color: 'red' }}>{error}</p>}
 
         <form onSubmit={handleSubmit}>
           <div className="form-section">
-            <h2 className="section-subtitle"><span className="step-number">1</span> Delivery</h2>
+            <h2 className="section-subtitle"><span className="step-number">1</span> Livraison</h2>
 
             <div className="input-group">
-              <label htmlFor="email">Email address *</label>
+              <label htmlFor="email">Adresse Email *</label>
               <input type="email" id="email" required placeholder="votre@email.com" />
             </div>
 
             <div className="input-row">
               <div className="input-group flex-1">
-                <label htmlFor="first-name">First name *</label>
+                <label htmlFor="first-name">Prénom *</label>
                 <input type="text" id="first-name" required />
               </div>
               <div className="input-group flex-1">
-                <label htmlFor="last-name">Last name *</label>
+                <label htmlFor="last-name">Nom *</label>
                 <input type="text" id="last-name" required />
               </div>
             </div>
 
             <div className="input-group">
-              <label htmlFor="phone">Phone number *</label>
+              <label htmlFor="phone">Numéro de Téléphone *</label>
               <input type="tel" id="phone" required />
             </div>
 
             <div className="input-group">
-              <label htmlFor="address">Address *</label>
+              <label htmlFor="address">Adresse *</label>
               <input type="text" id="address" required placeholder="Numéro, rue..." />
             </div>
           </div>
@@ -118,13 +119,13 @@ function Checkout() {
             </div>
           </div>
 
-          <button type="submit" className="btn-submit-order">PLACE ORDER</button>
+          <button type="submit" className="btn-submit-order">PASSER COMMANDE</button>
         </form>
       </section>
 
       <aside className="checkout-summary-column">
         <div className="summary-sticky-box">
-          <h2 className="summary-title">Your order</h2>
+          <h2 className="summary-title">Votre Commande</h2>
 
           <div className="checkout-items-list">
             {items.map((item) => (
@@ -140,7 +141,7 @@ function Checkout() {
                   <p className="checkout-item-name">{item.name}</p>
                   <p className="checkout-item-qty">x{item.quantity}</p>
                 </div>
-                <p className="checkout-item-price">${(item.price * item.quantity).toFixed(2)}</p>
+                <p className="checkout-item-price">{formatPrice(item.price * item.quantity)}</p>
               </div>
             ))}
           </div>
@@ -148,17 +149,17 @@ function Checkout() {
           <hr className="summary-divider" />
 
           <div className="summary-row">
-            <span>Subtotal</span>
-            <span>${subtotal.toFixed(2)}</span>
+            <span>Sous-total</span>
+            <span>{formatPrice(subtotal)}</span>
           </div>
           <div className="summary-row">
-            <span>Delivery Cost</span>
-            <span className="free-text">Free</span>
+            <span>Frais de Livraison</span>
+            <span className="free-text">Gratuit</span>
           </div>
           <hr className="summary-divider" />
           <div className="summary-row total-row">
             <span>Total</span>
-            <span>${total.toFixed(2)}</span>
+            <span>{formatPrice(total)}</span>
           </div>
         </div>
       </aside>

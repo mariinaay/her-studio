@@ -23,8 +23,8 @@ function SignIn() {
   return (
     <div className="login-wrapper">
       <main className="login-card">
-        <h1 className="login-title">Login</h1>
-        <p className="login-subtitle">Access your account to explore and manage your orders.</p>
+        <h1 className="login-title">Connexion</h1>
+        <p className="login-subtitle">Accédez à votre compte pour explorer et gérer vos commandes.</p>
 
         {error && <p style={{ color: 'red' }}>{error}</p>}
 
@@ -42,7 +42,7 @@ function SignIn() {
           </div>
 
           <div className="form-group">
-            <label htmlFor="password">Password</label>
+            <label htmlFor="password">Mot de passe</label>
             <input
               type="password"
               id="password"
@@ -53,10 +53,10 @@ function SignIn() {
             />
           </div>
 
-          <button type="submit" className="btn-login-submit">Login</button>
+          <button type="submit" className="btn-login-submit">Connexion</button>
         </form>
 
-        <p className="signup-redirect">Don't have an account? <Link to="/inscription">Sign Up</Link></p>
+        <p className="signup-redirect">Vous n'avez pas de compte? <Link to="/inscription">Inscription</Link></p>
       </main>
     </div>
   )

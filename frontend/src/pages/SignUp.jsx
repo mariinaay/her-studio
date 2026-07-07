@@ -30,20 +30,20 @@ function SignUp() {
   return (
     <div className="register-wrapper">
       <main className="login-card">
-        <h1 className="login-title">Create Account</h1>
-        <p className="login-subtitle">Sign up to access exclusive collections and manage your orders.</p>
+        <h1 className="login-title">Créer un Compte</h1>
+        <p className="login-subtitle">Inscrivez-vous pour accéder aux collections exclusives et gérer vos commandes.</p>
 
         {error && <p style={{ color: 'red' }}>{error}</p>}
 
         <form onSubmit={handleSubmit} className="login-form">
           <div className="form-group">
-            <label htmlFor="fullname">Full Name</label>
+            <label htmlFor="fullname">Nom Complet</label>
             <input
               type="text"
               id="fullname"
               value={fullname}
               onChange={(e) => setFullname(e.target.value)}
-              placeholder="Your Name"
+              placeholder="John Doe"
               required
             />
           </div>
@@ -61,7 +61,7 @@ function SignUp() {
           </div>
 
           <div className="form-group">
-            <label htmlFor="password">Password</label>
+            <label htmlFor="password">Mot de passe</label>
             <input
               type="password"
               id="password"
@@ -73,7 +73,7 @@ function SignUp() {
           </div>
 
           <div className="form-group">
-            <label htmlFor="confirm-password">Confirm Password</label>
+            <label htmlFor="confirm-password">Confirmer le Mot de passe</label>
             <input
               type="password"
               id="confirm-password"
@@ -84,10 +84,10 @@ function SignUp() {
             />
           </div>
 
-          <button type="submit" className="btn-login-submit">Sign Up</button>
+          <button type="submit" className="btn-login-submit">Inscription</button>
         </form>
 
-        <p className="signup-redirect">Already have an account? <Link to="/connexion">Login</Link></p>
+        <p className="signup-redirect">Vous avez déjà un compte? <Link to="/connexion">Connexion</Link></p>
       </main>
     </div>
   )

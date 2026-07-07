@@ -14,7 +14,7 @@ async function signup(req, res, next) {
     const passwordHash = await bcrypt.hash(password, 10)
     const user = await userModel.createUser({ firstName, lastName, email, passwordHash })
 
-    const token = generateToken({ id: user.id, email: user.email })
+const token = generateToken({ id: user.id, email: user.email, role: user.role })
 
     res.status(201).json({
       token,
@@ -45,7 +45,7 @@ async function login(req, res, next) {
       return res.status(401).json({ message: 'Email ou mot de passe incorrect' })
     }
 
-    const token = generateToken({ id: user.id, email: user.email })
+const token = generateToken({ id: user.id, email: user.email, role: user.role })
 
     res.json({
       token,

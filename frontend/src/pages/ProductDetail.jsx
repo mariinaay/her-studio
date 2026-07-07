@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import { API_URL, SERVER_URL } from '../config/api'
+import { formatPrice } from '../utils/formatPrice'
+
 
 function ProductDetail() {
   const { id } = useParams()
@@ -48,7 +50,7 @@ function ProductDetail() {
     <main className="product-page-container">
       <div className="back-zone">
         <button onClick={() => navigate(-1)} className="btn-back">
-          <i className="fa-solid fa-arrow-left"></i> Back
+          <i className="fa-solid fa-arrow-left"></i> Retour
         </button>
       </div>
 
@@ -72,7 +74,7 @@ function ProductDetail() {
         <div className="product-details">
           <div className="title-price-row">
             <h1 className="product-title">{product.name}</h1>
-            <span className="product-price">${Number(product.price).toFixed(2)}</span>
+            <span className="product-price">{formatPrice(product.price)}</span>
           </div>
 
           <div className="purchase-zone">
@@ -87,7 +89,7 @@ function ProductDetail() {
               />
               <button type="button" className="qty-btn plus" onClick={() => setQuantity((q) => q + 1)}>+</button>
             </div>
-            <button onClick={handleAddToCart} className="btn btn-secondary btn-cart">ADD TO CART</button>
+            <button onClick={handleAddToCart} className="btn btn-secondary btn-cart">AJOUTER AU PANIER</button>
           </div>
 
           <div className="product-tabs">
@@ -106,7 +108,7 @@ function ProductDetail() {
       <hr className="separator" />
 
       <section className="suggestions-section">
-        <h2 className="suggestions-title">You May Also Like</h2>
+        <h2 className="suggestions-title">Vous pourriez aussi aimer</h2>
 
         <div className="suggestions-grid">
           {suggestions.map((p) => (
@@ -120,7 +122,7 @@ function ProductDetail() {
                   />
                 </div>
                 <h3>{p.name}</h3>
-                <p>${Number(p.price).toFixed(2)}</p>
+                <p>{formatPrice(p.price)}</p>
               </div>
             </Link>
           ))}

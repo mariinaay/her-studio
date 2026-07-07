@@ -18,7 +18,7 @@ function Contact() {
   return (
     <>
       <header className="contact-header">
-        <h1>Contact Us</h1>
+        <h1>Contact Nous</h1>
       </header>
 
       <main className="main-wrapper">
@@ -42,33 +42,33 @@ function Contact() {
 
             <form className="grid-form" onSubmit={handleSubmit}>
               <div className="input-box">
-                <label htmlFor="name">Full Name:</label>
+                <label htmlFor="name">Nom Complet:</label>
                 <input type="text" id="name" placeholder="Name" value={form.name} onChange={handleChange} required />
               </div>
               <div className="input-box">
-                <label htmlFor="email">Email Address:</label>
+                <label htmlFor="email">Adresse Email:</label>
                 <input type="email" id="email" placeholder="Email" value={form.email} onChange={handleChange} required />
               </div>
               <div className="input-box">
-                <label htmlFor="phone">Phone Numbers:</label>
+                <label htmlFor="phone">Numéros de Téléphone:</label>
                 <input type="text" id="phone" placeholder="ex: 012345678" value={form.phone} onChange={handleChange} />
               </div>
               <div className="input-box">
-                <label htmlFor="subject">Subject:</label>
-                <input type="text" id="subject" placeholder="Enter Keyword" value={form.subject} onChange={handleChange} />
+                <label htmlFor="subject">Sujet:</label>
+                <input type="text" id="subject" placeholder="Entrez un mot-clé" value={form.subject} onChange={handleChange} />
               </div>
               <div className="input-box full-width">
-                <label htmlFor="message">Your Message:</label>
+                <label htmlFor="message">Votre Message:</label>
                 <textarea id="message" rows="6" placeholder="Message" value={form.message} onChange={handleChange} required></textarea>
               </div>
               <div className="full-width">
-                <button type="submit" className="btn-send">Send Message</button>
+                <button type="submit" className="btn-send">Envoyer le Message</button>
               </div>
             </form>
           </div>
 
           <aside className="info-sidebar">
-            <h3>Contact Us</h3>
+            <h3>Contacter-nous</h3>
 
             <div className="info-block">
               <h4>Address:</h4>
@@ -82,13 +82,13 @@ function Contact() {
             </div>
 
             <div className="info-block">
-              <h4>Open time:</h4>
+              <h4>Heures d'ouverture:</h4>
               <p>Monday - Friday: 08:00 - 20:00</p>
               <p>Saturday - Sunday: 10:00 - 18:00</p>
             </div>
 
             <div className="info-block">
-              <h4>Follow Us:</h4>
+              <h4>Réseaux Sociaux:</h4>
               <div className="social-icons">
                 <a href="#"><i className="fa-brands fa-facebook-f"></i></a>
                 <a href="#"><i className="fa-brands fa-instagram"></i></a>

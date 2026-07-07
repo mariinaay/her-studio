@@ -11,13 +11,13 @@ import Category from './pages/Category'
 import SignIn from './pages/SignIn'
 import SignUp from './pages/SignUp'
 import ScrollToTop from './components/ScrollToTop'
-
+import Dashboard from './pages/admin/Dashboard'
+import ProtectedAdminRoute from './components/ProtectedAdminRoute'
 
 function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
@@ -30,6 +30,14 @@ function App() {
           <Route path="produits/:type" element={<Category />} />
           <Route path="connexion" element={<SignIn />} />
           <Route path="inscription" element={<SignUp />} />
+          <Route
+            path="admin"
+            element={
+              <ProtectedAdminRoute>
+                <Dashboard />
+              </ProtectedAdminRoute>
+            }
+          />
         </Route>
       </Routes>
     </BrowserRouter>

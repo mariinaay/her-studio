@@ -2,20 +2,29 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { useAuth } from '../context/AuthContext'
 import { API_URL } from '../config/api'
+import { formatPrice } from '../utils/formatPrice'
+
+const STATUS_FR = {
+  pending: 'En attente',
+  paid: 'Payée',
+  shipped: 'Expédiée',
+  delivered: 'Livrée',
+  cancelled: 'Annulée',
+}
 
 function MyAccount() {
   const { user, token, isLoggedIn, logout } = useAuth()
   const navigate = useNavigate()
-const [orders, setOrders] = useState([])
+  const [orders, setOrders] = useState([])
 
   useEffect(() => {
     if (!isLoggedIn || !token) return
     fetch(`${API_URL}/orders`, {
-  headers: { Authorization: `Bearer ${token}` },
-})
-  .then((res) => res.json())
-  .then((data) => setOrders(data))
-  .catch((err) => console.error(err))
+      headers: { Authorization: `Bearer ${token}` },
+    })
+      .then((res) => res.json())
+      .then((data) => setOrders(data))
+      .catch((err) => console.error(err))
   }, [isLoggedIn, token])
 
   if (!isLoggedIn) {
@@ -73,40 +82,38 @@ const [orders, setOrders] = useState([])
               <span className="field-label">Email Address *</span>
               <span className="field-value">{user.email || '—'}</span>
             </div>
-            
+
           </div>
         </div>
 
-       
-        
-  <div className="info-card-block">
-  <div className="block-header">
-    <h3><i className="fa-solid fa-clock-rotate-left"></i> Mes Commandes</h3>
-  </div>
-  <div className="block-body">
-    {orders.length > 0 ? (
-      orders.map((order) => (
-        <div key={order.id} className="last-order-box" style={{ marginBottom: '20px' }}>
-          <div className="order-meta">
-            <span className="order-number">Commande n° {order.id}</span>
-            <span className="order-date">
-              Faite le : {new Date(order.created_at).toLocaleDateString('fr-FR')}
-            </span>
+        <div className="info-card-block">
+          <div className="block-header">
+            <h3><i className="fa-solid fa-clock-rotate-left"></i> Mes Commandes</h3>
           </div>
-          <div className="order-status" style={{ marginTop: '6px' }}>
-            Statut : <span className="status-badge">{order.status}</span>
+          <div className="block-body">
+            {orders.length > 0 ? (
+              orders.map((order) => (
+                <div key={order.id} className="last-order-box" style={{ marginBottom: '20px' }}>
+                  <div className="order-meta">
+                    <span className="order-number">Commande n° {order.id}</span>
+                    <span className="order-date">
+                      Faite le : {new Date(order.created_at).toLocaleDateString('fr-FR')}
+                    </span>
+                  </div>
+                  <div className="order-status" style={{ marginTop: '6px' }}>
+                    Statut : <span className="status-badge">{STATUS_FR[order.status] || order.status}</span>
+                  </div>
+                  <div style={{ marginTop: '8px', color: '#888', fontSize: '0.9rem' }}>
+                    Total : <strong>{formatPrice(order.total_amount)}</strong>
+                  </div>
+                  <OrderItems orderId={order.id} token={token} />
+                </div>
+              ))
+            ) : (
+              <p style={{ color: '#999', fontSize: '0.9rem' }}>Aucune commande pour le moment.</p>
+            )}
           </div>
-          <div style={{ marginTop: '8px', color: '#888', fontSize: '0.9rem' }}>
-            Total : <strong>${Number(order.total_amount).toFixed(2)}</strong>
-          </div>
-          <OrderItems orderId={order.id} token={token} />
         </div>
-      ))
-    ) : (
-      <p style={{ color: '#999', fontSize: '0.9rem' }}>Aucune commande pour le moment.</p>
-    )}
-  </div>
-</div>
       </section>
     </main>
   )

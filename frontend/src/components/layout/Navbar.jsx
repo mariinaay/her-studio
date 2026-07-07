@@ -29,6 +29,10 @@ function Navbar() {
 
         <Link to="/panier">Panier</Link>
         <Link to="/contact">Contact</Link>
+
+        {user?.role === 'admin' && (
+          <Link to="/admin">Dashboard</Link>
+        )}
       </nav>
 
       <div className="nav-buttons">
@@ -48,6 +52,7 @@ function Navbar() {
                 <hr className="dropdown-divider" />
                 <Link to="/mon-compte" className="dropdown-link"><i className="fa-regular fa-user"></i> Mon Profil</Link>
                 <Link to="/panier" className="dropdown-link"><i className="fa-solid fa-basket-shopping"></i> Mon Panier</Link>
+                
                 <button
                   onClick={logout}
                   className="dropdown-link logout"
